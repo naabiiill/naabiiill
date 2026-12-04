@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" alt="Nabil Mahmuud - Developer Banner">
+  <img src="github-banner.jpg" width="100%" alt="Nabil Mahmuud - Developer Banner">
 </p>
 
 # Hi, I'm Nabil Mahmuud 👋
