@@ -2,7 +2,7 @@
   <img src="github-banner.jpg" width="100%" alt="Nabil Mahmuud - Developer Banner">
 </p>
 
-# Hi, I'm Nabil Mahmuud 👋
+# Hi, I'm Nabil Mahmud 👋
 
 ### Computer Science & Engineering Student | Software Development | Machine Learning
 
